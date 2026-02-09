@@ -1,0 +1,20 @@
+○ ollama.service - Ollama Service
+     Loaded: loaded (]8;;file://gpu-2-chukei/etc/systemd/system/ollama.service/etc/systemd/system/ollama.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+    Drop-In: /etc/systemd/system/ollama.service.d
+             └─]8;;file://gpu-2-chukei/etc/systemd/system/ollama.service.d/override.confoverride.conf]8;;
+     Active: inactive (dead) since Mon 2026-02-09 20:11:58 JST; 23min ago
+   Duration: 2h 9min 55.599s
+    Process: 1989 ExecStart=/usr/local/bin/ollama serve (code=exited, status=0/SUCCESS)
+   Main PID: 1989 (code=exited, status=0/SUCCESS)
+        CPU: 376ms
+
+ 2月 09 18:02:02 gpu-2-chukei ollama[1989]: time=2026-02-09T18:02:02.769+09:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 36467"
+ 2月 09 18:02:02 gpu-2-chukei ollama[1989]: time=2026-02-09T18:02:02.801+09:00 level=INFO source=server.go:429 msg="starting runner" cmd="/usr/local/bin/ollama runner --ollama-engine --port 34287"
+ 2月 09 18:02:02 gpu-2-chukei ollama[1989]: time=2026-02-09T18:02:02.821+09:00 level=INFO source=runner.go:106 msg="experimental Vulkan support disabled.  To enable, set OLLAMA_VULKAN=1"
+ 2月 09 18:02:02 gpu-2-chukei ollama[1989]: time=2026-02-09T18:02:02.821+09:00 level=INFO source=types.go:60 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="31.3 GiB" available="30.0 GiB"
+ 2月 09 18:02:02 gpu-2-chukei ollama[1989]: time=2026-02-09T18:02:02.821+09:00 level=INFO source=routes.go:1725 msg="entering low vram mode" "total vram"="0 B" threshold="20.0 GiB"
+ 2月 09 20:08:45 gpu-2-chukei ollama[1989]: [GIN] 2026/02/09 - 20:08:45 | 200 |    7.288381ms |       127.0.0.1 | GET      "/"
+ 2月 09 20:08:45 gpu-2-chukei ollama[1989]: [GIN] 2026/02/09 - 20:08:45 | 404 |      12.423µs |       127.0.0.1 | GET      "/favicon.ico"
+ 2月 09 20:11:58 gpu-2-chukei systemd[1]: Stopping ollama.service - Ollama Service...
+ 2月 09 20:11:58 gpu-2-chukei systemd[1]: ollama.service: Deactivated successfully.
+ 2月 09 20:11:58 gpu-2-chukei systemd[1]: Stopped ollama.service - Ollama Service.
