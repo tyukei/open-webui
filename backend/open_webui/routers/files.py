@@ -263,10 +263,10 @@ def upload_file_handler(
             file.file,
             filename,
             {
-                "OpenWebUI-User-Email": user.email,
-                "OpenWebUI-User-Id": user.id,
-                "OpenWebUI-User-Name": user.name,
-                "OpenWebUI-File-Id": id,
+                "Be Higashi Free LLM-User-Email": user.email,
+                "Be Higashi Free LLM-User-Id": user.id,
+                "Be Higashi Free LLM-User-Name": user.name,
+                "Be Higashi Free LLM-File-Id": id,
             },
         )
 

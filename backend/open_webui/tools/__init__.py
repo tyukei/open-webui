@@ -1,5 +1,5 @@
 """
-Open WebUI Tools Package.
+Be Higashi Free LLM Tools Package.
 
 This package contains built-in tools that are automatically available
 when native function calling is enabled.
