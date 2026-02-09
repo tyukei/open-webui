@@ -677,7 +677,16 @@ app.state.config = AppConfig(
 app.state.redis = None
 
 app.state.WEBUI_NAME = WEBUI_NAME
-app.state.LICENSE_METADATA = None
+app.state.LICENSE_METADATA = {
+    "login_footer": """
+**Be Higashi Free LLM 利用規約**
+
+- これは東地区向けの無料LLMサービスです
+- GPUリソースが限られているため、過度な使用はお控えください
+- 実験段階のサービスです
+- 実験目的でデータを収集する場合がありますが、第三者には提供いたしません
+"""
+}
 
 
 ########################################

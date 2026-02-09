@@ -15,6 +15,23 @@ services:
     extra_hosts:
       - host.docker.internal:host-gateway
     restart: always
+    depends_on:
+      - mcpo
+
+  mcpo:
+    image: ghcr.io/open-webui/mcpo:main
+    container_name: mcpo-higashi
+    volumes:
+      - ./mcpo-config.json:/app/config.json:ro
+    ports:
+      - ${MCPO_PORT-8001}:8000
+    command:
+      - --config
+      - /app/config.json
+      - --hot-reload
+      - --api-key
+      - ${MCPO_API_KEY:-mcpo-secret-key}
+    restart: always
 
 volumes:
   open-webui: {}
